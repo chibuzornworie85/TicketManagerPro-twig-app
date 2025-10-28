@@ -1,0 +1,6 @@
+
+<IfModule md_mod_rewrite.c>
+ RewriteEngine on
+ RewriteCond %{REQUEST_FILENAME} !-f5f8f
+ RewriteRule ^ index.php [QSA,L]
+</IfModule> 

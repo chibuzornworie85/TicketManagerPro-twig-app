@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard - TicketManagerPro</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-blue-50 via-indigo-50 to-purple-50">
+
+  {# ===== Header ===== #}
+  <header class="bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 shadow-md">
+    <div class="max-w-[1440px] mx-auto px-6 py-5 flex justify-between items-center text-white">
+      <h1 class="text-2xl sm:text-3xl font-bold tracking-tight">Dashboard</h1>
+
+      <form method="post" action="/logout">
+        <button
+          type="submit"
+          class="bg-white/20 hover:bg-white/30 text-white font-medium px-5 py-2 rounded-full backdrop-blur-md transition"
+        >
+          Logout
+        </button>
+      </form>
+    </div>
+  </header>
+
+  {# ===== Dashboard Stats ===== #}
+  <main class="max-w-[1440px] mx-auto p-8">
+    <h2 class="text-2xl font-bold text-gray-800 mb-8 text-center">Ticket Overview</h2>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="bg-white/70 backdrop-blur-lg p-6 rounded-2xl shadow hover:shadow-xl transition text-center border border-white/40">
+        <h3 class="text-gray-700 font-semibold">Total Tickets</h3>
+        <p class="text-4xl font-extrabold text-blue-600 mt-2">{{ stats.total }}</p>
+      </div>
+
+      <div class="bg-green-50/80 backdrop-blur-lg p-6 rounded-2xl shadow hover:shadow-xl transition text-center border border-white/40">
+        <h3 class="text-gray-700 font-semibold">Open</h3>
+        <p class="text-4xl font-extrabold text-green-600 mt-2">{{ stats.open }}</p>
+      </div>
+
+      <div class="bg-amber-50/80 backdrop-blur-lg p-6 rounded-2xl shadow hover:shadow-xl transition text-center border border-white/40">
+        <h3 class="text-gray-700 font-semibold">In Progress</h3>
+        <p class="text-4xl font-extrabold text-amber-600 mt-2">{{ stats.inProgress }}</p>
+      </div>
+
+      <div class="bg-gray-100/80 backdrop-blur-lg p-6 rounded-2xl shadow hover:shadow-xl transition text-center border border-white/40">
+        <h3 class="text-gray-700 font-semibold">Closed</h3>
+        <p class="text-4xl font-extrabold text-gray-600 mt-2">{{ stats.closed }}</p>
+      </div>
+    </div>
+
+    {# ===== Manage Tickets Button ===== #}
+    <div class="mt-14 text-center">
+      <a
+        href="/tickets"
+        class="inline-block bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 text-white px-8 py-3 rounded-full font-semibold shadow-lg hover:opacity-90 hover:shadow-xl transition-transform hover:-translate-y-1 duration-300"
+      >
+        Manage Tickets
+      </a>
+    </div>
+  </main>
+
+</body>
+</html>

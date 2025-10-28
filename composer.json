@@ -1,0 +1,17 @@
+{
+    "name": "gewincodex/untitledfolder4",
+    "autoload": {
+        "psr-4": {
+            "Gewincodex\\Untitledfolder4\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "chibuzornworie85",
+            "email": "chibuzornworie85@gmail.com"
+        }
+    ],
+    "require": {
+        "twig/twig": "^3.21"
+    }
+}
